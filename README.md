@@ -72,6 +72,7 @@ schtasks /create /tn "PivotAgent" /tr "pythonw C:\pivot\agent.py" /sc onlogon /f
 | `egress_proxy.py` | Proxy HTTP đơn giản chạy phía server (test luồng proxy) |
 | `run.sh`, `run-win.bat` | Script chạy nhanh server + client |
 | `KICH_BAN_DEMO.md` | Kịch bản demo giả lập trojan 7 bước (autostart, mất mạng, exec, proxy) |
+| `DE_CUONG.md`, `DE_CUONG.docx` | Đề cương chi tiết đồ án — bản Word để nộp và bản markdown |
 | `HUONG_DAN.md` | Hướng dẫn đầy đủ: biến môi trường, Docker 2 mạng, giới hạn |
 | `GHICHU.md` | Ghi chú chạy ngầm / test Colab / discover |
 | `BAO_CAO.md` | Báo cáo môn học |
